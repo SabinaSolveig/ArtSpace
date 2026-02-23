@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Арт Пространство</string>
+    <string name ="previous_button">Предыдущий</string>>
+    <string name="next_button">Следующий</string>
+    <string name="art_image_description">Картина: %1$s, Автор: %2$s, Год: %3$s</string>
+    <string name="cd_next_artwork">Следующая картина</string>
+    <string name="cd_previous_artwork">Предыдущая картина</string>
+    <string name="cd_next_artwork_disabled">Следующая картина недоступна, это последняя работа</string>
+    <string name="cd_previous_artwork_disabled">Предыдущая картина недоступна, это первая работа</string>
+
+    <string name="art1_title">Избушка в зимнем лесу</string>
+    <string name="art1_artist">Алексей Саврасов</string>
+    <string name="art1_year">1888 год</string>
+
+    <string name="art2_title">Над вечным покоем</string>
+    <string name="art2_artist">Исаак Левитан</string>
+    <string name="art2_year">1894 год</string>
+
+    <string name="art3_title">Рожь</string>
+    <string name="art3_artist">Иван Шишкин</string>
+    <string name="art3_year">1878 год</string>
+
+    <string name="art4_title">После дождя</string>
+    <string name="art4_artist">Архип Куинджи</string>
+    <string name="art4_year">1879 год</string>
+
+    <string name="art5_title">Демон сидящий</string>
+    <string name="art5_artist">Михаил Врубель</string>
+    <string name="art5_year">1890 год</string>
+</resources>

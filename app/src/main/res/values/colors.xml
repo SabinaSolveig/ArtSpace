@@ -2,4 +2,16 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <color name="brand_secondary">#6366F1</color>
+    <color name="brand_primary">#4F46E5</color>
+    <color name="brand_primary_disabled">#4F46E5</color>
+    <color name="brand_on_primary">#FFFFFF</color>
+    <color name="brand_on_primary_disabled">#80FFFFFF</color>
+
+    <color name="brand_outline">#180fb8</color>
+    <color name="brand_outline_disabled">#804F46E5</color>
+
+
+
 </resources>

@@ -1,3 +1,30 @@
 <resources>
     <string name="app_name">ArtSpace</string>
+    <string name ="previous_button">Previous</string>
+    <string name="next_button">Next</string>
+    <string name="art_image_description">Artwork: %1$s, Artist: %2$s, Year: %3$s</string>
+    <string name="cd_next_artwork">Next artwork</string>
+    <string name="cd_previous_artwork">Previous artwork</string>
+    <string name="cd_next_artwork_disabled">Next artwork unavailable, this is the last item</string>
+    <string name="cd_previous_artwork_disabled">Previous artwork unavailable, this is the first item</string>
+
+    <string name="art1_title">The hut in the winter Forest</string>
+    <string name="art1_artist">Aleksej Savrasov</string>
+    <string name="art1_year">1888</string>
+
+    <string name="art2_title">Above the Eternal Rest</string>
+    <string name="art2_artist">Isaac Levitan</string>
+    <string name="art2_year">1894</string>
+
+    <string name="art3_title">Rye field</string>
+    <string name="art3_artist">Ivan Shishkin</string>
+    <string name="art3_year">1878</string>
+
+    <string name="art4_title">After a rain</string>
+    <string name="art4_artist">Arkhip Kuindzhi</string>
+    <string name="art4_year">1879</string>
+
+    <string name="art5_title">The Demon Seated</string>
+    <string name="art5_artist">Mikhail Vrubel</string>
+    <string name="art5_year">1890</string>
 </resources>
