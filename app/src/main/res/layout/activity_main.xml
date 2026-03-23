@@ -1,19 +1,111 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:paddingBottom="@dimen/navigation_bar_fallback"
     tools:context=".MainActivity">
 
     <TextView
+        android:id="@+id/textAppTitle"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Hello World!"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
+        android:text="@string/app_name"
+        android:textSize="@dimen/title_text_size"
+        android:textStyle="bold"
+        android:padding="@dimen/padding_16"
+        app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <ImageView
+        android:id="@+id/imageViewArt"
+        android:layout_width="@dimen/padding_0"
+        android:layout_height="@dimen/padding_0"
+        android:scaleType="fitCenter"
+        android:padding="@dimen/padding_16"
+        android:importantForAccessibility="yes"
+        app:layout_constraintTop_toBottomOf="@id/textAppTitle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHeight_percent="0.6" />
+
+    <androidx.constraintlayout.widget.Barrier
+        android:id="@+id/barrierImageBottom"
+        app:barrierDirection="bottom"
+        app:constraint_referenced_ids="imageViewArt"
+        android:layout_height="wrap_content"
+        android:layout_width="wrap_content"/>
+
+    <TextView
+        android:id="@+id/textTitle"
+        android:layout_width="@dimen/padding_0"
+        android:layout_height="wrap_content"
+        android:text="@string/art1_title"
+        android:textSize="@dimen/art_text_size"
+        android:textStyle="bold"
+        android:textAlignment="center"
+        android:paddingHorizontal="@dimen/padding_16"
+        android:layout_marginTop="@dimen/padding_8"
+        app:layout_constraintTop_toBottomOf="@id/barrierImageBottom"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <TextView
+        android:id="@+id/textArtist"
+        android:layout_width="@dimen/padding_0"
+        android:layout_height="wrap_content"
+        android:text="@string/art1_artist"
+        android:textAlignment="center"
+        android:textSize="@dimen/artist_text_size"
+        android:paddingHorizontal="@dimen/padding_16"
+        android:layout_marginTop="@dimen/padding_4"
+        app:layout_constraintTop_toBottomOf="@id/textTitle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <TextView
+        android:id="@+id/textYear"
+        android:layout_width="@dimen/padding_0"
+        android:layout_height="wrap_content"
+        android:text="@string/art1_year"
+        android:textAlignment="center"
+        android:textSize="@dimen/year_text_size"
+        android:textColor="@android:color/darker_gray"
+        android:paddingHorizontal="@dimen/padding_16"
+        android:layout_marginTop="@dimen/padding_4"
+        app:layout_constraintTop_toBottomOf="@id/textArtist"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <Button
+        android:id="@+id/buttonPrevious"
+        style="@style/AppButton.Outlined"
+        android:layout_width="@dimen/padding_0"
+        android:layout_height="wrap_content"
+        android:text="@string/previous_button"
+        android:enabled="false"
+        android:layout_marginEnd="@dimen/padding_8"
+        android:layout_marginBottom="@dimen/padding_24"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/buttonNext"
+        app:layout_constraintWidth_percent="0.45" />
+
+    <Button
+        android:id="@+id/buttonNext"
+        style="@style/AppButton.Outlined"
+        android:layout_width="@dimen/padding_0"
+        android:layout_height="wrap_content"
+        android:text="@string/next_button"
+        android:layout_marginStart="@dimen/padding_8"
+        android:layout_marginBottom="@dimen/padding_24"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toEndOf="@id/buttonPrevious"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintWidth_percent="0.45" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>
